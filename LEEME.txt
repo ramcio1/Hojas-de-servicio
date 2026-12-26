@@ -1,0 +1,15 @@
+COMPILAR LA APP DE IPHONE SIN MAC (iOS 14.2 + TrollStore)
+
+1. Crea una cuenta gratis en github.com y un repositorio PUBLICO nuevo (ej. santek-ordenes).
+   Es publico a proposito: asi la compilacion en Mac es gratis. En este paquete NO hay claves ni tokens.
+2. Sube TODO el contenido de esta carpeta al repositorio (Add file > Upload files).
+   Si GitHub no sube la carpeta oculta ".github", crea el archivo a mano:
+   Add file > Create new file, nombre:  .github/workflows/compilar-ipa.yml
+   y pega el texto de compilar-ipa.yml.txt.
+3. Entra a la pestana Actions > "Compilar IPA" > Run workflow. Tarda unos 10 a 15 minutos.
+4. Al terminar, abre la ejecucion y baja el artefacto "SantekOrdenes-ipa" (un zip con SantekOrdenes.ipa).
+5. Pasa el .ipa al iPhone (AirDrop, Archivos, correo) y abrelo con TrollStore > Install.
+6. Abre la app, configura Dropbox dentro de la app (Seccion 7 > Configurar Dropbox) y listo.
+
+Para actualizar: cambia www/index.html en el repositorio, vuelve a correr "Compilar IPA" e instala el nuevo .ipa
+con TrollStore encima del anterior (conserva los datos).
